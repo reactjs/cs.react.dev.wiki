@@ -1,7 +1,7 @@
 |English|Czech|
 |--|--|
 |React|React|
-|state|React|
+|state|stav|
 |component|komponenta|
 |hook|hook|
 |children||
