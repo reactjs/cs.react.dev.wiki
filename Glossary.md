@@ -1,16 +1,20 @@
 |English|Czech|
 |--|--|
 |React|React|
-|state||
-|component||
-|hook||
+|state|React|
+|component|komponenta|
+|hook|hook|
 |children||
 |parent||
-|element||
-|function||
-|higher-order component||
+|element|element|
+|function|funkce|
 |mount||
-|render||
-|variable||
-|data||
-
+|render|rendrovat|
+|variable|proměnná|
+|data|data|
+|autocomplete|našeptávač|
+|linter|linter|
+|open-source|open-source|
+|sandbox|sandbox|
+|pull request|pull request|
+|render|rendrovat|
