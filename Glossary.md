@@ -18,3 +18,4 @@
 |sandbox|sandbox|
 |pull request|pull request|
 |render|rendrovat|
+|string|řetězec|
